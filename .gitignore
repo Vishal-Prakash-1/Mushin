@@ -1,0 +1,3 @@
+# Local-only notes (never commit)
+*.local.md
+.DS_Store
